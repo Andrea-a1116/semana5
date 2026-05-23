@@ -1,0 +1,4 @@
+
+¿Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada?
+
+Las APIs son un puente de código muy importante y de ayuda hacia la comunidad porque con ellas se puede comunicar y compartir información de forma inmediata y organizada. Igualmente, la comunidad puede enviar reportes de cualquier situación. La información se envía a un sistema que la recibe y la procesa y es segura en caso de que se pierda información, donde se puede utilizar para beneficio de las personas, como, por ejemplo, que las autoridades puedan reaccionar más rápido. Las APIs mejoran la comunicación entre las personas de una comunidad por su increíble funcionamiento. Además, hacen más fácil organizar y dar seguimiento a los reportes enviados. En síntesis, ayudan a que la comunidad trabaje mejor en conjunto.

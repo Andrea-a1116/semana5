@@ -1,0 +1,8 @@
+http://localhost:3000
+Muestra el mensaje de Servidor activo.
+
+http://localhost:3000/saludo
+Muestra el mensaje de Hola comunidad.
+
+http://localhost:3000/mensaje/juan
+Muestra el mensaje de Hola juan.

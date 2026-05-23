@@ -1,0 +1,5 @@
+Qué hace esta ruta post y Para qué podría servir en una aplicación comunitaria.
+
+Esta ruta POST nos ayuda a recibir información que envía un usuario desde una aplicación o web y es cuando el servidor toma el mensaje que proviene del cuerpo de la solicitud y lo guarda en una variable llamada “mensaje”. Después de eso, responde en formato JSON donde se refleja que se recibió el mensaje y reporte debidamente.
+
+Así mismo, esta ruta es ideal para la comunidad, pues permite enviar reportes sobre situaciones importantes de lo que ocurra. De esta forma, la información queda organizada y puede ser revisada más fácilmente.
